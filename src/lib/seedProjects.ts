@@ -5,14 +5,15 @@ import type { Project } from './types'
 // (or by hand) the first time you set the site up.
 export const seedProjects: Project[] = [
   {
-    id: 'evidentiary',
+    id: 'provenance',
     order: 1,
-    name: 'EVIDENTIARY',
+    name: 'Provenance',
     description:
-      'A multi tenant SaaS project management platform for legal and engineering firms. Built the React and TypeScript interface end to end down to the Node.js, Express, and MongoDB backend, then rebuilt how user roles work under the hood with proper RBAC middleware so each tenant only sees what it should.',
-    role: 'Lead developer',
-    status: 'In progress',
-    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'RBAC'],
+      'Designed the frontend and built the database and backend for an 11 stage, stage gated project lifecycle with finance, a client portal and an audit trail',
+    role: 'Lead developer', 
+    status: 'Live',
+    tags: ['React', 'TypeScript', 'Node.js', 'Express', 'PostgreSql', 'RBAC', 'Row level security'],
+    repoUrl: 'https://github.com/Musa-Ntuli012/Provenance',
   },
   {
     id: 'nexuspay',
@@ -30,51 +31,31 @@ export const seedProjects: Project[] = [
     order: 3,
     name: 'PulseCare',
     description:
-      'An Android healthcare monitoring app built for pacemaker patients, where uptime is not optional. Hit 99.9% uptime with HIPAA aligned encryption, and added a medication reminder that cut missed doses by 85% plus a sub two second SOS alert.',
+      'A premium Flutter healthcare app designed for pacemaker patients. PulseCare helps users track their vital signs, manage medications, schedule appointments, and access emergency features.',
     role: 'Developer',
     status: 'Live',
-    tags: ['Kotlin', 'Firebase', 'Material Design 3', 'MVVM'],
-    repoUrl: 'https://github.com/XENTRIX-Portfolio/PulseCare',
+    tags: ['Flutter', 'Firebase', 'Material Design 3', 'MVVM'],
+    repoUrl: 'https://github.com/Musa-Ntuli012/PulseCare',
   },
   {
-    id: 'stock-management',
+    id: 'lm-legal',
     order: 4,
-    name: 'Stock Management System',
+    name: 'LM Legal',
     description:
-      'An inventory platform tracking over 1,000 items live through Firebase, with tiered permissions so staff only touch what they are supposed to. An analytics dashboard on top cut stockouts by 60% and pushed audit accuracy to 99.8%.',
+      'MVP for a legal learning pilot, with six stage matters, human marking, four roles, multi factor authentication and a hash chained audit log.',
     role: 'Developer',
     status: 'Live',
-    tags: ['React', 'Firebase', 'Node.js', 'Material UI', 'Chart.js'],
-    repoUrl: 'https://github.com/XENTRIX-Portfolio/Stock-ManagementSite',
+    tags: ['React', 'TypeScript', 'Node.js', 'MongoDB', 'Docker'],
+    repoUrl: 'https://github.com/Musa-Ntuli012/lm-legal-mvp',
   },
   {
-    id: 'serve-sa',
+    id: 'statement-analyser',
     order: 5,
-    name: 'ServeSA',
+    name: 'Statement Analyser',
     description:
-      'A municipal service portal handling over 200 daily citizen requests, built for the South African context.',
+      'imports CSV and PDF bank statements locally and turns them into spending insights, with a categoriser that learns from corrections.',
     role: 'Developer',
-    status: 'Live',
-    tags: ['React', 'Node.js', 'MongoDB'],
-  },
-  {
-    id: 'hourzzz',
-    order: 6,
-    name: 'Hourzzz',
-    description:
-      'An employee time tracking app built to simplify shift logging and payroll handoffs.',
-    role: 'Developer',
-    status: 'Live',
-    tags: ['React', 'Firebase'],
-  },
-  {
-    id: 'esp-client',
-    order: 7,
-    name: 'ESP Client',
-    description:
-      'A load shedding management system that pulls live schedules through API integration.',
-    role: 'Developer',
-    status: 'Live',
-    tags: ['JavaScript', 'API Integration'],
+    status: 'In progress',
+    tags: ['Python', 'FastAPI', 'PostgreSQL', 'scikit-learn'],
   },
 ]
